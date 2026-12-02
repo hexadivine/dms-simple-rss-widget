@@ -1,0 +1,13 @@
+{
+  "id": "dmsSimpleRssWidget",
+  "name": "Simple RSS Feed Widget",
+  "description": "Desktop RSS and Atom reader with feed management, thumbnails and automatic refresh.",
+  "version": "1.1.0",
+  "author": "HexaDivine",
+  "type": "desktop",
+  "capabilities": ["desktop-widget"],
+  "component": "./RssWidget.qml",
+  "icon": "rss_feed",
+  "settings": "./RssSettings.qml",
+  "permissions": ["settings_read", "settings_write"]
+}
