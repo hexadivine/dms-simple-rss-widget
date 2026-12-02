@@ -1,0 +1,13 @@
+{
+  "id": "dmsSimpleRssWidget",
+  "name": "Simple RSS Widget",
+  "description": "Bar widget that fetches RSS/Atom feeds and shows them in a classic list with thumbnail on the left and text on the right.",
+  "version": "1.0.0",
+  "author": "you",
+  "type": "widget",
+  "capabilities": ["dankbar-widget"],
+  "component": "./RssWidget.qml",
+  "icon": "rss_feed",
+  "settings": "./RssSettings.qml",
+  "permissions": ["settings_read", "settings_write"]
+}
